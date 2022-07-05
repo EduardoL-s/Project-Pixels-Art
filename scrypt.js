@@ -1,4 +1,6 @@
 const quadro = document.getElementById('pixel-board');
+const opcoesCor = document.getElementById('color-palette');
+const cores = document.getElementsByClassName('color');
 
 function geraQuadro(t) {
   for (let coluna = 0; coluna < t; coluna += 1) {
@@ -14,3 +16,12 @@ function geraQuadro(t) {
 }
 
 geraQuadro(5);
+
+function selecionarCor(selecionado) {
+  for (let index = 0; index < cores.length; index += 1) {
+    cores[index].classList.remove('selected');
+}
+  selecionado.target.classList.add('selected');
+}
+
+opcoesCor.addEventListener('click', selecionarCor);
