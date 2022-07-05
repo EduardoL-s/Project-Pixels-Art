@@ -1,0 +1,34 @@
+#color-palette, #pixel-board {
+    padding: 20px;
+}
+
+.color {
+    display: inline-block;
+    border: black solid 1px;
+    width: 40px;
+    height: 40px;
+}
+
+.color:nth-child(1) {
+    background-color: black;
+}
+
+.color:nth-child(2) {
+    background-color: red;
+}
+
+.color:nth-child(3) {
+    background-color: blue;
+}
+
+.color:nth-child(4) {
+    background-color: yellow;
+}
+
+.pixel {
+    display: inline-block;
+    border: black solid 1px;
+    width: 40px;
+    height: 40px;
+    background-color: white;
+}
