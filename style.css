@@ -9,19 +9,19 @@
     height: 40px;
 }
 
-.color:nth-child(1) {
+.preto {
     background-color: black;
 }
 
-.color:nth-child(2) {
+.vermelho {
     background-color: red;
 }
 
-.color:nth-child(3) {
+.azul {
     background-color: blue;
 }
 
-.color:nth-child(4) {
+.amarelo {
     background-color: yellow;
 }
 
